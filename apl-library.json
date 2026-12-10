@@ -1,20 +1,20 @@
 {
-  "name": "ideasim",
-  "package": "ideasim",
-  "version": "1.0.0",
-  "title": "مكتبة ideasim للغة APL",
-  "description": "مكتبة ideasim للغة APL. كلمات عربية للغة APL تلف حزمة ideasim.",
-  "entry": "ideasim_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ideasim"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ideasim"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ideasim"
+ "name": "ideasim",
+ "package": "ideasim",
+ "version": "1.0.0",
+ "title": "مكتبة ideasim للغة APL",
+ "description": "محاكاة تنافس الأفكار بموذج النسخ والتحوّر بأسماء عربية: إعدادات المحاكاة ومعاملاتها العشوائية.",
+ "entry": "ideasim_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ideasim"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ideasim"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ideasim"
 }
